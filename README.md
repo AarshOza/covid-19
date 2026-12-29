@@ -1,4 +1,4 @@
-# Covid-19 Stats
+# COVID-19 Dashboard
 
 COVID-19 cases and deaths worldwide and by country, from the World Health Organization's weekly data. I first built it in 2020 while learning React.
 

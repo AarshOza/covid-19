@@ -91,7 +91,7 @@ export default function App() {
 
   return (
     <Container as="main" className="py-4">
-      <h1 className="text-center h2 mb-4">Covid-19 Stats</h1>
+      <h1 className="text-center h2 mb-4">COVID-19 Dashboard</h1>
       {data ? (
         <Stats data={data} />
       ) : failed ? (
