@@ -1,0 +1,12 @@
+/* A flag as wide as its card, in flag-icons' 4:3 shape. */
+.flag.fi {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.chart {
+  position: relative;
+  height: 24rem;
+}
