@@ -6,5 +6,7 @@ import stats from './api/stats.js';
 const serveStats = (server) => void server.middlewares.use('/api/stats', stats);
 
 export default defineConfig({
+  // Keep the flags as separate files, so only the ones on screen are downloaded.
+  build: { assetsInlineLimit: 0 },
   plugins: [react(), { name: 'api', configureServer: serveStats, configurePreviewServer: serveStats }],
 });
