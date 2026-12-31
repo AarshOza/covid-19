@@ -39,6 +39,10 @@ The 2020 design, captured in 2026 with [disease.sh](https://disease.sh) data sta
 
 <img src="docs/before.jpg" alt="The 2020 design with Cases, Deaths and Recovered cards, a cumulative chart and country cards" width="600">
 
+## Roadmap
+
+What could come next is in [ROADMAP.md](ROADMAP.md).
+
 ## Changes in 2026
 
 Modernized with [Claude Code](https://claude.com/claude-code). The original is in the git history.
