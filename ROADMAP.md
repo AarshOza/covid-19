@@ -13,4 +13,5 @@ What could come next, in rough order of importance. Nothing here is promised or 
 
 ## Site
 
+- [ ] **Show a world map of cases by country.** An idea from my older COVID-19 Tracker. WHO's file has no coordinates, so the map needs its own. Countries that don't report must look different from zero.
 - [ ] **Add a preview picture** for when the site is shared in a message.
